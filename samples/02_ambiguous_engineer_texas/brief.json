@@ -1,0 +1,189 @@
+{
+  "request": {
+    "role": "Backend Software Engineer (Python)",
+    "location": "Houston, Texas",
+    "seniority": null,
+    "work_mode": null,
+    "currency": null,
+    "details": null
+  },
+  "summary": "The talent market for Backend Software Engineer (Python) in Houston, Texas features 139 relevant postings across 63 distinct employers. Salary data is available for 18.7 percent of postings, showing a median annual salary of 135,400 USD.",
+  "insights": [
+    {
+      "text": "There are 139 relevant postings distributed among 63 distinct employers.",
+      "dimension": "demand",
+      "confidence": "High",
+      "postings_behind": 139
+    },
+    {
+      "text": "Compensation data is disclosed in 26 postings, representing 18.7 percent of the relevant total, with a median of 135,400 USD and a maximum of 220,500 USD.",
+      "dimension": "compensation",
+      "confidence": "High",
+      "postings_behind": 26
+    },
+    {
+      "text": "Python is the leading skill, appearing in 66.9 percent of postings, followed by Java at 23.0 percent and AWS at 21.6 percent.",
+      "dimension": "skills",
+      "confidence": "High",
+      "postings_behind": 139
+    },
+    {
+      "text": "Top employers include JPMorgan Chase with 28 postings and Base Power Company with 6 postings.",
+      "dimension": "employers",
+      "confidence": "High",
+      "postings_behind": 139
+    },
+    {
+      "text": "A total of 43.9 percent of postings were published in the last 7 days, with a median posting age of 19.6 days.",
+      "dimension": "recency",
+      "confidence": "High",
+      "postings_behind": 139
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Backend Software Engineer (Python)",
+    "salary_band": {
+      "min": 128440.0,
+      "median": 135400.0,
+      "max": 167472.0,
+      "currency": "USD",
+      "period": "year",
+      "based_on_postings": 26
+    },
+    "top_skills": [
+      "Python",
+      "Java",
+      "AWS",
+      "React",
+      "SQL",
+      "Databricks",
+      "Spring Boot",
+      "Django"
+    ]
+  },
+  "hiring_outlook": {
+    "rating": "Competitive",
+    "reason": "many employers chasing the same profile; pay and ad quality matter"
+  },
+  "metrics": {
+    "demand": {
+      "relevant_postings": 139,
+      "fetched_postings": 709,
+      "median_age_days": 19.6,
+      "pct_posted_last_7_days": 43.9,
+      "pct_posted_last_30_days": 59.7,
+      "top_employers": [
+        {
+          "employer": "JPMorgan Chase",
+          "postings": 28
+        },
+        {
+          "employer": "JPMorganChase",
+          "postings": 22
+        },
+        {
+          "employer": "JPMorgan Chase Bank, N.A.",
+          "postings": 7
+        },
+        {
+          "employer": "Base Power Company",
+          "postings": 6
+        },
+        {
+          "employer": "Cisco",
+          "postings": 5
+        }
+      ],
+      "distinct_employers": 63
+    },
+    "compensation": {
+      "n_with_salary": 26,
+      "disclosure_pct": 18.7,
+      "currency": "USD",
+      "period": "year",
+      "estimated_pay_ignored": 112,
+      "converted_to_annual": 0,
+      "outliers_dropped": 1,
+      "min": 72500,
+      "p25": 128440,
+      "median": 135400,
+      "p75": 167472,
+      "max": 220500
+    },
+    "skills": [
+      {
+        "skill": "Python",
+        "postings": 93,
+        "pct": 66.9
+      },
+      {
+        "skill": "Java",
+        "postings": 32,
+        "pct": 23.0
+      },
+      {
+        "skill": "AWS",
+        "postings": 30,
+        "pct": 21.6
+      },
+      {
+        "skill": "React",
+        "postings": 16,
+        "pct": 11.5
+      },
+      {
+        "skill": "SQL",
+        "postings": 14,
+        "pct": 10.1
+      },
+      {
+        "skill": "Databricks",
+        "postings": 7,
+        "pct": 5.0
+      },
+      {
+        "skill": "Spring Boot",
+        "postings": 6,
+        "pct": 4.3
+      },
+      {
+        "skill": "Django",
+        "postings": 5,
+        "pct": 3.6
+      },
+      {
+        "skill": "Kubernetes",
+        "postings": 3,
+        "pct": 2.2
+      },
+      {
+        "skill": "FastAPI",
+        "postings": 3,
+        "pct": 2.2
+      },
+      {
+        "skill": "TypeScript",
+        "postings": 3,
+        "pct": 2.2
+      },
+      {
+        "skill": "LangGraph",
+        "postings": 3,
+        "pct": 2.2
+      }
+    ]
+  },
+  "run_notes": [
+    "Asked: What specific type of engineer are you looking for (e.g., Software, Civil, Mechanical)? → Answer: Software engineer (backend, Python)",
+    "Asked: Which city or specific region in Texas would you like to search in? → Answer: Houston city, not the whole state",
+    "Assumption: Assumed no specific seniority restriction",
+    "Assumption: Assumed no specific work mode restriction",
+    "Fetch pass 1: 109 postings returned (before de-duplication).",
+    "Broadened search (attempt 1): days 30→90, location 'Houston'→'Texas', titles ['Backend Software Engineer', 'Python Developer', 'Backend Developer', 'Python Software Engineer', 'Software Engineer Python', 'Python Backend Developer'].",
+    "Fetch pass 2: 893 postings returned (before de-duplication).",
+    "709 postings found; analysed the 400 best matches (cost cap).",
+    "Postings fetched (unique): 709; sent to analysis: 400 in 4 batch(es); judged relevant: 139.",
+    "Ignored 112 posting(s) whose salary was an Adzuna estimate, not employer-stated.",
+    "Dropped 1 salary outlier(s) (more than 5x away from the median)."
+  ]
+}

@@ -1,7 +1,14 @@
 """CLI:  python main.py "Data Analyst" "Bangalore" [--seniority senior] [--remote] [--currency INR] [--review-plan]"""
 import argparse
+import sys
 
 from scout.runner import run_scout, save_run
+
+for stream in (sys.stdout, sys.stderr):
+    try:
+        stream.reconfigure(encoding="utf-8")
+    except Exception:
+        pass
 
 
 def ask(questions):

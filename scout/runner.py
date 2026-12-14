@@ -14,7 +14,8 @@ def run_scout(request: dict, answer_clarify: Callable[[list[str]], list[str] | s
               graph=None, thread_id: str | None = None) -> dict:
     """review_plan=None -> skip the plan-approval pause. Returns final state (incl. 'questions_log')."""
     graph = graph or build_graph()
-    cfg = {"configurable": {"thread_id": thread_id or str(uuid.uuid4()), "approve_plan": review_plan is not None}}
+    cfg = {"configurable": {"thread_id": thread_id or str(uuid.uuid4()), "approve_plan": review_plan is not None},
+           "max_concurrency": 2}
     out = graph.invoke({"request": request, "user_id": user_id}, cfg)
     asked = []
     while "__interrupt__" in out:
@@ -32,6 +33,7 @@ def run_scout(request: dict, answer_clarify: Callable[[list[str]], list[str] | s
 def save_run(out: dict, folder: str | Path) -> None:
     folder = Path(folder)
     folder.mkdir(parents=True, exist_ok=True)
-    (folder / "brief.json").write_text(json.dumps(out["brief"], indent=2, ensure_ascii=False))
-    (folder / "brief.md").write_text(out["brief_markdown"])
-    (folder / "questions.json").write_text(json.dumps(out.get("questions_log", []), indent=2, ensure_ascii=False))
+    (folder / "brief.json").write_text(json.dumps(out["brief"], indent=2, ensure_ascii=False), encoding="utf-8")
+    (folder / "brief.md").write_text(out["brief_markdown"], encoding="utf-8")
+    (folder / "questions.json").write_text(
+        json.dumps(out.get("questions_log", []), indent=2, ensure_ascii=False), encoding="utf-8")

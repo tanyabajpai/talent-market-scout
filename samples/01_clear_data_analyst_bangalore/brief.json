@@ -1,0 +1,182 @@
+{
+  "request": {
+    "role": "Data Analyst",
+    "location": "Bangalore",
+    "seniority": null,
+    "work_mode": null,
+    "currency": null,
+    "details": null
+  },
+  "summary": "The talent market for Data Analyst in Bangalore features 61 relevant postings across 48 distinct employers. Only 2 postings include salary data, reflecting a low disclosure percentage of 3.3 percent.",
+  "insights": [
+    {
+      "text": "There are 61 relevant job postings from 48 distinct employers, indicating moderate market activity.",
+      "dimension": "demand",
+      "confidence": "High",
+      "postings_behind": 61
+    },
+    {
+      "text": "A total of 42.6 percent of postings were published in the last 7 days, and 100.0 percent were posted in the last 30 days.",
+      "dimension": "recency",
+      "confidence": "High",
+      "postings_behind": 61
+    },
+    {
+      "text": "Top employers include Target with 3 postings, Eurofins GSC IT DC with 3 postings, Lowe's Home Centers with 3 postings, Stanley Black and Decker with 2 postings, and BlackRock with 2 postings.",
+      "dimension": "employers",
+      "confidence": "High",
+      "postings_behind": 61
+    },
+    {
+      "text": "Compensation data is scarce with only 2 postings providing salaries, showing a median annual pay of 1525000 INR with a range from 1450000 INR to 1600000 INR.",
+      "dimension": "compensation",
+      "confidence": "Low",
+      "postings_behind": 2
+    },
+    {
+      "text": "The most in-demand skills are SQL at 8.2 percent and Power BI at 8.2 percent, followed by Python at 4.9 percent.",
+      "dimension": "skills",
+      "confidence": "High",
+      "postings_behind": 61
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Data Analyst",
+    "salary_band": {
+      "min": 1450000.0,
+      "median": 1525000.0,
+      "max": 1600000.0,
+      "currency": "INR",
+      "period": "year",
+      "based_on_postings": 2
+    },
+    "top_skills": [
+      "SQL",
+      "Power BI",
+      "Python",
+      "PySpark",
+      "GIS",
+      "SAS",
+      "PL/SQL",
+      "AWS"
+    ]
+  },
+  "hiring_outlook": {
+    "rating": "Competitive",
+    "reason": "many employers chasing the same profile; pay and ad quality matter"
+  },
+  "metrics": {
+    "demand": {
+      "relevant_postings": 61,
+      "fetched_postings": 344,
+      "median_age_days": 9.2,
+      "pct_posted_last_7_days": 42.6,
+      "pct_posted_last_30_days": 100.0,
+      "top_employers": [
+        {
+          "employer": "Target",
+          "postings": 3
+        },
+        {
+          "employer": "Eurofins GSC IT DC",
+          "postings": 3
+        },
+        {
+          "employer": "Lowe's Home Centers",
+          "postings": 3
+        },
+        {
+          "employer": "Stanley Black and Decker",
+          "postings": 2
+        },
+        {
+          "employer": "BlackRock",
+          "postings": 2
+        }
+      ],
+      "distinct_employers": 48
+    },
+    "compensation": {
+      "n_with_salary": 2,
+      "disclosure_pct": 3.3,
+      "currency": "INR",
+      "period": "year",
+      "estimated_pay_ignored": 0,
+      "converted_to_annual": 0,
+      "outliers_dropped": 0,
+      "min": 1450000,
+      "p25": 1450000,
+      "median": 1525000,
+      "p75": 1600000,
+      "max": 1600000
+    },
+    "skills": [
+      {
+        "skill": "SQL",
+        "postings": 5,
+        "pct": 8.2
+      },
+      {
+        "skill": "Power BI",
+        "postings": 5,
+        "pct": 8.2
+      },
+      {
+        "skill": "Python",
+        "postings": 3,
+        "pct": 4.9
+      },
+      {
+        "skill": "PySpark",
+        "postings": 2,
+        "pct": 3.3
+      },
+      {
+        "skill": "GIS",
+        "postings": 2,
+        "pct": 3.3
+      },
+      {
+        "skill": "SAS",
+        "postings": 1,
+        "pct": 1.6
+      },
+      {
+        "skill": "PL/SQL",
+        "postings": 1,
+        "pct": 1.6
+      },
+      {
+        "skill": "AWS",
+        "postings": 1,
+        "pct": 1.6
+      },
+      {
+        "skill": "Power Query",
+        "postings": 1,
+        "pct": 1.6
+      },
+      {
+        "skill": "DAX",
+        "postings": 1,
+        "pct": 1.6
+      },
+      {
+        "skill": "SAP",
+        "postings": 1,
+        "pct": 1.6
+      },
+      {
+        "skill": "Databricks",
+        "postings": 1,
+        "pct": 1.6
+      }
+    ]
+  },
+  "run_notes": [
+    "No clarifying questions were needed.",
+    "Assumption: Assumed any seniority level is acceptable since seniority was not specified.",
+    "Fetch pass 1: 412 postings returned (before de-duplication).",
+    "Postings fetched (unique): 344; sent to analysis: 344 in 4 batch(es); judged relevant: 61."
+  ]
+}

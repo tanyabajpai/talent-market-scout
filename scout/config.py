@@ -15,9 +15,9 @@ ADZUNA_APP_KEY = os.getenv("ADZUNA_APP_KEY", "")
 MAX_CLARIFY_ROUNDS = 2      # after this, proceed with stated assumptions
 MAX_PLAN_EDIT_ROUNDS = 3
 MAX_BROADEN_RETRIES = 2     # spec: at most twice
-MAX_TOOL_ROUNDS = 4         # model <-> tool loop inside one fetch node
+MAX_TOOL_ROUNDS = int(os.getenv("MAX_TOOL_ROUNDS", "4"))   # model <-> tool loop inside one fetch node
 MAX_POSTINGS = 400          # hard cap sent to analysis (cost guard)
-BATCH_SIZE = 50             # postings per LLM analysis call (spec: split when >200)
+BATCH_SIZE = int(os.getenv("BATCH_SIZE", "50"))            # postings per LLM analysis call (spec: split when >200)
 DESCRIPTION_CHARS = 500     # per-posting description snippet sent to the LLM
 
 # Confidence thresholds (number of postings behind a finding).

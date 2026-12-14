@@ -162,6 +162,9 @@ def fetch_postings(state: dict):
                 new += tm.artifact or []
                 if str(tm.content).startswith("ERROR"):
                     notes.append(f"Jobs API: {tm.content}")
+    except llm.LLMUnavailableError:
+        raise
+    
     except Exception as e:  # LLM/tool-loop failure must not kill the run
         notes.append(f"Tool-calling loop failed ({type(e).__name__}); fell back to direct searches.")
     if calls_made == 0:  # deterministic fallback: the plan is explicit enough to execute without the model

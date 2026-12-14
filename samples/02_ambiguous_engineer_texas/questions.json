@@ -1,0 +1,12 @@
+[
+  {
+    "questions": [
+      "What specific type of engineer are you looking for (e.g., Software, Civil, Mechanical)?",
+      "Which city or specific region in Texas would you like to search in?"
+    ],
+    "answers": [
+      "Software engineer (backend, Python)",
+      "Houston city, not the whole state"
+    ]
+  }
+]
