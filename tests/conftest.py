@@ -122,3 +122,9 @@ def fake_llm(monkeypatch):
         monkeypatch.setattr(llm, "tool_model", f.tool_model)
         return f
     return install
+
+@pytest.fixture(autouse=True)
+def pin_config(monkeypatch):
+    """Tests must not depend on the developer's .env (e.g. BATCH_SIZE=100 for free-tier use)."""
+    monkeypatch.setattr(config, "BATCH_SIZE", 50)
+    monkeypatch.setattr(config, "MAX_TOOL_ROUNDS", 4)
