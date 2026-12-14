@@ -19,7 +19,7 @@ def graph():
 S = st.session_state
 S.setdefault("thread", str(uuid.uuid4())); S.setdefault("out", None); S.setdefault("started", False)
 review = st.sidebar.checkbox("Let me approve the search plan", value=True)
-cfg = lambda: {"configurable": {"thread_id": S.thread, "approve_plan": review}}
+cfg = lambda: {"configurable": {"thread_id": S.thread, "approve_plan": review}, "max_concurrency": 2}
 
 
 def resume(value):
